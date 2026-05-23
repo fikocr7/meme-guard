@@ -1,6 +1,6 @@
 # MemeGuard
 
-MemeGuard adalah MVP website screener meme coin yang membantu mengecek sinyal risiko sebelum membeli token spekulatif.
+MemeGuard adalah MVP website screener meme coin yang membantu mengecek sinyal risiko sebelum membeli token spekulatif. Dashboard ini sengaja fokus ke anti-rug indicators, bukan prediksi profit.
 
 Fitur utama:
 
